@@ -1,0 +1,14 @@
+/.lake/
+/build/
+/lake-packages/
+
+# Lean / editor artifacts
+*.olean
+*.ilean
+*.trace
+*.log
+.DS_Store
+
+# VSCode / Cursor
+.vscode/
+.cursor/
